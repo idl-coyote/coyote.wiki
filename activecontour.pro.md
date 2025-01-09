@@ -1,7 +1,6 @@
 <html>
 
 <body>
-    <!--StartFragment-->
     <div id="routine-details"
         style="color: rgb(0, 0, 0); font-family: Helvetica, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
         <div class="routine-details details" id="ActiveContour"
@@ -281,13 +280,10 @@
     <div id="attributes"
         style="color: rgb(0, 0, 0); font-family: Helvetica, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
         <h2 style="font-weight: normal; color: rgb(135, 30, 49); margin-top: 1.5em;">File attributes</h2>
-        Modification date: | Fri Oct 25 18:07:48 2013
-        -- | --
-        Lines: | 205
-        Docformat: | rst rst
-
+        Modification date: Fri Oct 25 18:07:48 2013
+        Lines: 205
+        Docformat: rst rst
     </div>
-    <!--EndFragment-->
 </body>
 
 </html>
